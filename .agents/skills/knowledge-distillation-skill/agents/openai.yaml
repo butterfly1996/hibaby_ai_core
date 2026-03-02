@@ -1,0 +1,4 @@
+interface:
+  display_name: "Knowledge Distillation learning"
+  short_description: "Train a student models via knowledge distillation and export artifacts"
+  default_prompt: "Use this skill to analyze data and modify deeplearning models."
